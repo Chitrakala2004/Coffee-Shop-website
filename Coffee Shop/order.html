@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order Here</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Order section -->
+       <section class="order-section">
+        <div class="section-content">
+            <h2 class="section-title">Place Your Order</h2>
+
+            <form class="order-form">
+                <div>
+                    <label>Hot Beverages (₹50)</label>
+                    <input type="number" min="0" value="0" data-item="Hot Beverages">
+                </div>
+
+                <div>
+                    <label>Cold Beverages (₹110)</label>
+                    <input type="number" min="0" value="0" data-item="Cold Beverages">
+                </div>
+
+                <div>
+                    <label>Refreshments (₹90)</label>
+                    <input type="number" min="0" value="0" data-item="Refreshment">
+                </div>
+
+                <div>
+                    <label>Special Combos (₹200)</label>
+                    <input type="number" min="0" value="0" data-item="Special Combos">
+                </div>
+
+                <div>
+                    <label>Dessert (₹120)</label>
+                    <input type="number" min="0" value="0" data-item="Dessert">
+                </div>
+
+                <div>
+                    <label>Burger & French Fries (₹150)</label>
+                    <input type="number" min="0" value="0" data-item="Burger & French Fries">
+                </div>
+
+                <div class="button-section">
+                    <button type="submit" class="btn-primary">Generate Bill</button>
+                    <a href="index.html" class="btn-secondary">Back</a>
+                </div>
+            </form>
+
+            <!-- Warning message -->
+             <p id="billMessage"></p>
+
+            <!-- Display Bill -->
+            <div class="bill-section hidden">
+                <h2>Bill Details</h2>
+                <div id="billOutput"></div>
+            </div>
+        </div>
+       </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
